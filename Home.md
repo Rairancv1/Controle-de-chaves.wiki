@@ -1,5 +1,5 @@
 
 | Nome  | Responsabilidade | E-mail |GitHub |
 | ------------- | ------------- | ------------- |------------- |
-| Rairan  |  Protipagem das telas no MarvelApp  | caang.2022119isinf38@aluno.ifpi.edu.br  |Rairamcv1  |
-| Jose Victor  | Criar a tela wiki Documento de visão  | caang.2022119isinf23@aluno.ifpi.edu.br  |Joseif23  |
+| Rairan  |  Historias de usuarios  | caang.2022119isinf38@aluno.ifpi.edu.br  |Rairamcv1  |
+| Jose Victor  | Diagrama de uso  | caang.2022119isinf23@aluno.ifpi.edu.br  |Joseif23  |
