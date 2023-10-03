@@ -1,6 +1,6 @@
 # Projeto Info2b
 
-# Equipe
+##  Equipe
 
 | Nome  | Responsabilidade | E-mail |GitHub |
 | ------------- | ------------- | ------------- |------------- |
