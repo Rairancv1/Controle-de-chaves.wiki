@@ -2,8 +2,8 @@
 
 | Identificador  | História | Pontuação |
 | ------------- | ------------- | ------------- |
-| US01  |  Tabela História do usuário  | 0 |
-| US02  | Diagrama de caso de uso.  | 0 |
-| US03  | Diagrama de caso de uso.  | 0 |
-| US04  | Diagrama de caso de uso.  | 0 |
-| US05  | Diagrama de caso de uso.  | 0 |
+| US01  |  Eu Como Cordenador | 0 |
+| US02  | Eu Como   | 0 |
+| US03  | Eu Como   | 0 |
+| US04  | Eu Como   | 0 |
+| US05  | Eu Como   | 0 |
