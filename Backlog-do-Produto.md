@@ -3,7 +3,7 @@
 | Identificador  | História | Pontuação |
 | ------------- | ------------- | ------------- |
 | US01  |  Eu Como Coordenador Gostaria de autorizar um usuário/aluno a pegar uma chave  | 0 |
-| US02  | Eu Como professor Gostaria de receber uma notificação ou uma especie de lembrete quando estiver proximo do horario de devolução da chave, Gostaria de solicitar o uso de alguma chave e gostaria de aautorizar alunos a pegar alguma chave.  | 0 |
+| US02  | Eu Como Professor Gostaria de receber uma notificação ou uma especie de lembrete quando estiver proximo do horario de devolução da chave, Gostaria de solicitar o uso de alguma chave e gostaria de aautorizar alunos a pegar alguma chave.  | 0 |
 | US03  | Eu Como Vigilante gostaria de saber quais as chaves que não foram devolvidas, Gostaria de receber as chaves de volta ao final do uso delas e gostaria de ter algum registro de quem solicitou o uso das chaves. | 0 |
 | US04  | Eu Como   | 0 |
 | US05  | Eu Como   | 0 |
