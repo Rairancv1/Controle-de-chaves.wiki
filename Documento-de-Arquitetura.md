@@ -13,7 +13,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Professor  | O professor ira fazer o pedido de uso das chaves e também poderá autorizar alunos a pegarem chaves sobre responsabilidade do propio.  |
 | Aluno | o aluno poderá entrar nesse sistema e pedir alguma chave através de alguma permissão de um professor ou supervisão de um monitor. |
 ##  2.2 Descrições de Casos de Uso
-| First Header  | Second Header |
+| Caso de Uso  | Descrição |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
