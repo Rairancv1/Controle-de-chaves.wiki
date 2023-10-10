@@ -3,3 +3,4 @@
 Este documento possui como finalidade a solução do problema do gerenciamento das chaves relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal os servidores da escola.
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
+# 2. Visão dos Casos de Uso
