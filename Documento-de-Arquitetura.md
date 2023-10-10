@@ -6,3 +6,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 2. Visão dos Casos de Uso
 
 ## 2.1 Atores de Casos de Uso
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
