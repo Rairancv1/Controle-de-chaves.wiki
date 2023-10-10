@@ -4,7 +4,7 @@ Este documento possui como finalidade a solução do problema do gerenciamento d
 ## 1.2 Escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2. Visão dos Casos de Uso
-
+![controle_de_chaves1 drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/38c2b59a-e20a-4588-bb96-7d3d1204d8c9)
 ## 2.1 Atores de Casos de Uso
 | Ator  | Descrição  |
 | ------------- | ------------- |
@@ -12,7 +12,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Vigilante  | O vigilante autorizara os pedidos de uso das chaves dos usuários assim como o coordenador. |
 | Professor  | O professor ira fazer o pedido de uso das chaves e também poderá autorizar alunos a pegarem chaves sobre responsabilidade do propio.  |
 | Aluno | o aluno poderá entrar nesse sistema e pedir alguma chave através de alguma permissão de um professor ou supervisão de um monitor. |
-![controle_de_chaves1 drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/38c2b59a-e20a-4588-bb96-7d3d1204d8c9)
+
 ##  2.2 Descrições de Casos de Uso
 | Caso de Uso  | Descrição |
 | ------------- | ------------- |
