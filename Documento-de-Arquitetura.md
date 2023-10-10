@@ -10,3 +10,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | ------------- | ------------- |
 | Coordenador  | Content Cell  |
 | Content Cell  | Content Cell  |
+| Coordenador  | Content Cell  |
+| Content Cell  | Content Cell  |
