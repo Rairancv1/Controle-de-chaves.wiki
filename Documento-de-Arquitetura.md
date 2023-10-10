@@ -15,7 +15,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ##  2.2 Descrições de Casos de Uso
 | Caso de Uso  | Descrição |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|   | Content Cell  |
+| UC01-Registrar  | Registro de novas chaves ou ate chaves reservas  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
