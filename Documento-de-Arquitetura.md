@@ -16,5 +16,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Caso de Uso  | Descrição |
 | ------------- | ------------- |
 | UC01-Registrar novas chaves  | Registro de novas chaves ou ate chaves reservas  |
-| UC02-notificação de lembrete  | Notificação mandada a um usuário que esta com a posse de uma chave quando o horário de devolução estiver proximo  |
-| Content Cell  | Content Cell  |
+| UC02-notificação de lembrete  | Notificação mandada a um usuário que esta com a posse de uma chave quando o horário de devolução estiver proximo. |
+| UC03 | Content Cell  |
