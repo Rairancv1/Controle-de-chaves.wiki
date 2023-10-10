@@ -10,5 +10,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | ------------- | ------------- |
 | Coordenador  | O coordenador autorizara o pedido de uso das chaves e cadastrara novas chaves |
 | Vigilante  | O vigilante autorizara os pedidos de uso das chaves dos usuários assim como o coordenador. |
-| Professor  | O professor ira fazer o pedido de uso das chaves e também poderá autorizar alunos a pegarem chaves sobre respo sabilidade dele  |
+| Professor  | O professor ira fazer o pedido de uso das chaves e também poderá autorizar alunos a pegarem chaves sobre responsabilidade dele  |
 | Content Cell  | Content Cell  |
