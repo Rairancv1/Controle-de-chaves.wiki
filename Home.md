@@ -1,4 +1,4 @@
-# Projeto Info2b
+# Projeto Escola-X
 
 ##  Equipe
 
