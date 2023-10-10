@@ -9,6 +9,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Ator  | Descrição  |
 | ------------- | ------------- |
 | Coordenador  | O coordenador autorizara o pedido de uso das chaves e cadastrara novas chaves |
-| Vigilante  | O vigilante autorizara os pedidos de uso das chaves dos usuários assim como o coordenador |
+| Vigilante  | O vigilante autorizara os pedidos de uso das chaves dos usuários assim como o coordenador. |
 | Coordenador  | Content Cell  |
 | Content Cell  | Content Cell  |
