@@ -17,4 +17,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | ------------- | ------------- |
 | UC01-Registrar novas chaves  | Registro de novas chaves ou ate chaves reservas  |
 | UC02-notificação de lembrete  | Notificação mandada a um usuário que esta com a posse de uma chave quando o horário de devolução estiver proximo. |
+![controle_de_chaves1 drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/38c2b59a-e20a-4588-bb96-7d3d1204d8c9)
+
 | UC03-Notificação de confirmação | Notificação mandada a um usuário que fez uma solicitação   |
