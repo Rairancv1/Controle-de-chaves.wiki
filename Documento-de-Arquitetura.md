@@ -21,3 +21,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC03-Notificação de confirmação | Notificação mandada a um usuário que fez uma solicitação   |
 # 3. Visão Lógica
 ## 3.1 Classe
+![diagramaClasse drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/e9f0e9cb-cb48-4b8a-906f-86659164d775)
+
