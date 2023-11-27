@@ -12,4 +12,3 @@
 # Diagrama de casos de uso
 
 ![controle_de_chaves drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/b1f83038-0aeb-4f1e-b437-9fd922faea1d)
-![](https://app.diagrams.net/)
