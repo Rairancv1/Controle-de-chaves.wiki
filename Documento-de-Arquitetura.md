@@ -22,7 +22,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC04-Registro de chave em uso | confirmação de uso de uma chave,ou seja a confirmação de que um usuário    |
 # 3. Visão Lógica
 ## 3.1 Classe
-
-![3diagramaClasse drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/6d8085af-21ba-4785-a3e6-fbf64b9ac19c)
+![3diagramaClasse drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/489dbb41-11a1-4981-9cbe-e05b57eef733)
 
 
