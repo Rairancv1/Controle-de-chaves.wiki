@@ -24,4 +24,4 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.1 Classe
 ![3diagramaClasse drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/489dbb41-11a1-4981-9cbe-e05b57eef733)
 ![image](https://github.com/Rairancv1/Controle-de-chaves/assets/146005743/53965e4e-f6d8-4a25-9054-1069c144f424)
-
+# 3.2 Colaboração de classes
