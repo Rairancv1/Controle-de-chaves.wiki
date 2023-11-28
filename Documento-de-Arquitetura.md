@@ -48,4 +48,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 **Responsabilidade:** emAberto() - Listar as chaves não devolvidas
 
-- Verificar posse sem data de devolução.
+- Verificar posses que estejam com data de devolução em aberto.
+- Listar os dados do usuário e da chave
