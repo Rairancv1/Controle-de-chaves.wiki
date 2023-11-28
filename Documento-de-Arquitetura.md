@@ -37,7 +37,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |pesquisar(chave)|Colaboração: posse em aberto|
 
 # 3.2.2 Lógica das Responsabilidades
-**Classe:** Posse
+**Classe:** Posse  
 **Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 - Criar um objeto usuário com os dados recebidos.
