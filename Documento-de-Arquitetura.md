@@ -19,7 +19,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC01-Registrar novas chaves  | Registro de novas chaves ou ate chaves reservas  |
 | UC02-notificação de lembrete  | Notificação mandada a um usuário que esta com a posse de uma chave quando o horário de devolução estiver proximo. |
 | UC03-Notificação de confirmação | Notificação mandada a um usuário que fez uma solicitação   |
-| UC04-Registro de chave em uso | confirmação de uso de uma chave,ou seja a confirmação de que um usuário    |
+| UC04-Registro de chave em uso | confirmação de uso de uma chave,ou seja a confirmação de que um usuário solicitou e esta em posse da chave requerida   |
 # 3. Visão Lógica
 ## 3.1 Classe
 ![3diagramaClasse drawio](https://github.com/Rairancv1/Controle-de-chaves/assets/136648301/489dbb41-11a1-4981-9cbe-e05b57eef733)
