@@ -45,3 +45,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 - Verificar se o usuário e chave existem.
 - Verificar se a chave está disponível para uma nova posse.
 - Verificar se o usuário tem autorização para receber a posse da chave.
+
+**Responsabilidade:** emAberto() - Listar as chaves não devolvidas
+
+- Verificar posse sem data de devolução.
